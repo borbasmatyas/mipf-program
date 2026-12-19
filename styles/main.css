@@ -23,24 +23,29 @@
 
 :root {
 
-	--header-background-color: #ffffff;
+	--header-background-color: #FFFFFF;
 
-	--primary-text-color: #6e909d;
-	--secondary-text-color: #6e909d;
+	--primary-text-color: #A1BDB6;
+	--secondary-text-color: #6A87D3;
 	
-	--highlight-color: #ee7a68;
+	--highlight-color: #CD3229;
 
-	--primary-time-color: #ee7a68;
-	--secondary-time-color: #193e4d;
+	--primary-time-color: #6A87D3;
+	--secondary-time-color: #2B395F;
 
-	--venu-slot-background-color: #ee7a68;
-	--venu-slot-text-color: #ffffff;
+	--venu-slot-background-color: #A1BDB6;
+	--venu-slot-text-color: #2B395F;
 
-	--primary-background-color: #193e4d;
-	--secondary-background-color: #284d5c;
+	--primary-background-color: #2B395F;
+	--secondary-background-color: #1F2A48;
 
-	--event-highlight-background: #193e4d;
-	--event-highlight-border-color: #ecee68;
+	--event-highlight-background: #1F2A48;
+	--event-highlight-border-color: #CD3229;
+
+	--session-venue-color: #A1BDB6;
+	--friend-highlight-color: #6A87D3;
+	--shared-highlight-color: #384E8E;
+	--current-time-color: #CD3229;
 
 	font-family: ui-monospace, monospace;
 	font-size: 14px; 
@@ -50,7 +55,9 @@
 }
 
 
-html, body { background: #193e4d; }
+html, body {
+	background: var(--primary-background-color);
+}
 
 .mipfeszt {
 	font-family: 'MIPFESZT_02', sans-serif;
@@ -160,7 +167,7 @@ article {
 
 	article.fentvonal {
 		margin-top: 25px;
-		border-top: 1px solid red;
+		border-top: 1px solid var(--highlight-color);
 	}
 
 /*

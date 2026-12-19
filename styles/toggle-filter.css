@@ -15,8 +15,9 @@
 }
 
 .highlight-toggle.active {
-    background-color: var(--primary-background-color);
-    border-color: var(--primary-background-color);
+    background-color: var(--highlight-color);
+    border-color: var(--highlight-color);
+    color: #fff;
 }
 
 @supports( display:grid ) {
