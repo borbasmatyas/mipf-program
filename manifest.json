@@ -3,8 +3,8 @@
   "short_name": "Fesztivál program",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#193e4d",
-  "theme_color": "#193e4d",
+  "background_color": "#2B395F",
+  "theme_color": "#2B395F",
   "icons": [
     {
       "src": "/images/icons/icon-192.png",

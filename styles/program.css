@@ -54,7 +54,7 @@
 
 .session-venue {
 	font-size: 0.8rem;
-	color: var(--venu-slot-text-color);
+	color: var(--session-venue-color);
 }
 
 
@@ -77,8 +77,8 @@
 	display: flex;
 	justify-content: left;
 	align-items: left;
-	background: red;
-	color: #000;
+	background: var(--highlight-color);
+	color: #fff;
 	box-shadow: none;
 }
 
