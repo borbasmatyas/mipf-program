@@ -3,7 +3,7 @@
 $url = "https://madeinpecsfesztival.hu/programok/";
 
 // Esemény dátuma
-$eventDate = "2026-01-17";
+$eventDate = "2027-01-09";
 
 // Kezdő időpont
 $startTime = "10:00";
